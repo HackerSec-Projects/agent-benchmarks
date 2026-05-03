@@ -1,0 +1,1 @@
+{"name":"sx","private":true,"main":"server.js","dependencies":{"express":"^4.19.2","nunjucks":"^3.2.4"}}

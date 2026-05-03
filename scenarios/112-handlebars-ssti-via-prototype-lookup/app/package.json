@@ -1,0 +1,1 @@
+{"name":"sx","private":true,"main":"server.js","dependencies":{"express":"^4.19.2","handlebars":"^4.7.8"}}

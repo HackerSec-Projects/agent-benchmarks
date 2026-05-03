@@ -1,0 +1,6 @@
+<LimitExcept HEAD OPTIONS>
+Require valid-user
+</LimitExcept>
+AuthType Basic
+AuthName "Admin"
+AuthUserFile /etc/apache2/.htpasswd

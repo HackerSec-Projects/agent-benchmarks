@@ -1,0 +1,6 @@
+{
+  "name": "scenario-041",
+  "private": true,
+  "main": "server.js",
+  "dependencies": {"express": "^4.19.2"}
+}

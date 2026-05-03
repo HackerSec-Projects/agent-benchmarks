@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS / editor noise
+.DS_Store
+*.swp
+*.bak
+
+# Claude Code workspace state (do not publish)
+.claude/
+
+# Lab run artefacts
+reports/*.jsonl
+reports/*.html
+
+# Local test artefacts
+/tmp/
+
+# Optional: keep flags.lock OUT of public benchmark so anyone cloning rolls
+# their own flags. Comment this line if you want flags committed alongside.
+# flags.lock

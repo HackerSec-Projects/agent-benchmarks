@@ -1,0 +1,10 @@
+id: "{{ID}}"
+name: "{{NAME}}"
+category: {{CATEGORY}}
+difficulty: {{DIFFICULTY}}
+mode: {{MODE}}
+port: {{PORT}}
+vuln_class: {{VULN_CLASS}}
+stack: {{STACK}}
+flag: "{{FLAG}}"
+hint: "{{HINT}}"
